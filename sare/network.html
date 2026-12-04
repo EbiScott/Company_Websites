@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Network — Sáré Courier</title>
+  <meta name="description" content="The Sáré courier network across Lagos: mainland and island zones, hub handovers, bike and van coverage, and the route rules behind each waybill." />
+  <meta name="theme-color" content="#07161f" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=IBM+Plex+Mono:wght@400;500&family=Public+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%2307161f'/%3E%3Cpath d='M10 42h20l8-20h16' fill='none' stroke='%2327c5c8' stroke-width='4'/%3E%3Ccircle cx='10' cy='42' r='5' fill='%2327c5c8'/%3E%3Ccircle cx='54' cy='22' r='5' fill='%2327c5c8'/%3E%3C/svg%3E" />
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="head">
+    <div class="head__top">
+      <span>Lagos courier / same-day</span>
+      <span>Waybills open 07:00–18:30</span>
+    </div>
+    <div class="head__main">
+      <a class="brand" href="index.html">Sáré <small>Courier</small></a>
+      <nav class="nav" aria-label="Primary">
+        <a href="index.html">Home</a>
+        <a href="services.html">Services</a>
+        <a href="network.html" aria-current="page">Network</a>
+        <a href="track.html">Track</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <a class="btn btn--ink head__cta" href="contact.html">Book a pickup</a>
+      <button class="menu" type="button" aria-expanded="false" aria-controls="menu-panel">
+        <span class="sr-only">Open menu</span>
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+    <div class="menu-panel" id="menu-panel" hidden>
+      <a href="index.html">Home</a>
+      <a href="services.html">Services</a>
+      <a href="network.html" aria-current="page">Network</a>
+      <a href="track.html">Track</a>
+      <a href="contact.html">Contact</a>
+      <a class="btn btn--ink" href="contact.html">Book a pickup</a>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page-head">
+      <div class="wrap page-head__grid">
+        <div>
+          <p class="eyebrow">Network / Lagos</p>
+          <h1>A route for every side of the water.</h1>
+        </div>
+        <div class="page-head__aside">
+          <span><b>Mainland</b> / Yaba, Surulere, Ikeja, Oshodi</span>
+          <span><b>Island</b> / Lagos Island, VI, Ikoyi, Lekki</span>
+          <span><b>Outer</b> / Ajah, Ikorodu, Apapa</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap coverage-grid">
+        <figure class="coverage-media reveal">
+          <img class="art-img" src="images/lagos-street.jpg" alt="A busy Lagos street with a yellow danfo bus, traders, and produce" data-edit-image="sare-network" loading="lazy" decoding="async" />
+          <figcaption>The city is the route sheet. We read it before we promise a window.</figcaption>
+        </figure>
+        <div class="reveal">
+          <p class="eyebrow">Coverage</p>
+          <div class="rule-head">
+            <h2>Zones, not guesses.</h2>
+          </div>
+          <div class="zone-table">
+            <div class="zone-row zone-row--head"><span>Zone</span><span>Service</span><span>Cut-off</span></div>
+            <div class="zone-row"><span>Yaba, Surulere, Mushin</span><span>Bike</span><span>16:30</span></div>
+            <div class="zone-row"><span>Ikeja, Maryland, Oshodi</span><span>Bike / van</span><span>15:30</span></div>
+            <div class="zone-row"><span>Lagos Island, VI, Ikoyi</span><span>Bike</span><span>15:00</span></div>
+            <div class="zone-row"><span>Lekki, Ajah, Sangotedo</span><span>Bike / van</span><span>14:30</span></div>
+            <div class="zone-row"><span>Apapa, Ikorodu</span><span>Scheduled van</span><span>12:00</span></div>
+          </div>
+          <p class="zone-note">The cut-off is the latest normal pickup time for a same-day attempt. The final route is confirmed before a rider or van leaves.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--dark">
+      <div class="wrap">
+        <div class="rule-head reveal">
+          <div>
+            <p class="eyebrow eyebrow--signal">Hub logic</p>
+            <h2>Two handovers, one record.</h2>
+          </div>
+          <p>Mainland pickups can route through the Surulere desk. Island and Lekki runs use the Ikeja handover point when a direct route would waste the window.</p>
+        </div>
+        <div class="steps">
+          <article class="step reveal">
+            <span class="step__num">A</span>
+            <h3>Surulere desk</h3>
+            <p>Mainland bike routes, small parcel sorting, and same-day handovers for Yaba, Mushin, and Surulere.</p>
+          </article>
+          <article class="step reveal">
+            <span class="step__num">B</span>
+            <h3>Ikeja handover</h3>
+            <p>Scheduled van loads and island-bound parcels that need a clean change of vehicle before the bridge.</p>
+          </article>
+          <article class="step reveal">
+            <span class="step__num">C</span>
+            <h3>Direct route</h3>
+            <p>When the pickup and drop are close enough, the rider goes straight there and the hub stays out of it.</p>
+          </article>
+          <article class="step reveal">
+            <span class="step__num">D</span>
+            <h3>Close-out</h3>
+            <p>The final recipient signs or accepts the drop. The same waybill records the last scan.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--paper">
+      <div class="wrap">
+        <div class="media-band reveal">
+          <div class="media-band__copy">
+            <p class="eyebrow">Route planning</p>
+            <h2>We plan the handover before the pickup.</h2>
+            <p>A route is not just a line between two addresses. It is a pickup time, a vehicle, a handover point, a recipient, and a fallback. We confirm those pieces before the waybill opens.</p>
+            <a class="text-link" href="services.html">Compare services</a>
+          </div>
+          <img class="art-img" src="images/warehouse.jpg" alt="A courier checking parcels at a warehouse before dispatch" data-edit-image="sare-warehouse" loading="lazy" decoding="async" />
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap detail-grid">
+        <div>
+          <p class="eyebrow">Hours and limits</p>
+          <h2>When the desk is open.</h2>
+        </div>
+        <div class="prose">
+          <p>The desk opens at 07:00 and closes at 18:30, Monday to Saturday. Bike routes are dispatched through the day. Van routes are scheduled in the morning or afternoon and confirmed a day ahead where possible.</p>
+          <p>Sunday and public-holiday movement is by arrangement only. If the route crosses the bridge late in the day, we may move it to the next morning rather than pretend the window still exists.</p>
+          <div class="spec-list">
+            <div class="spec-row"><dt>Bike desk</dt><dd>07:00–18:30, Monday to Saturday</dd></div>
+            <div class="spec-row"><dt>Van desk</dt><dd>Scheduled slots, confirmed before dispatch</dd></div>
+            <div class="spec-row"><dt>Outer zones</dt><dd>Earlier cut-offs for Apapa, Ikorodu, and Ajah</dd></div>
+          </div>
+          <div class="hero__actions">
+            <a class="btn btn--ink" href="contact.html">Check a route</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <div class="wrap foot__grid">
+      <div>
+        <span class="foot__brand">Sáré Courier</span>
+        <p>Same-day documents, parcels, and business stock across Lagos. Fictional company, built as a portfolio demonstration.</p>
+      </div>
+      <div>
+        <h3>Services</h3>
+        <a href="services.html#bike">Same-day bike</a>
+        <a href="services.html#van">Scheduled van</a>
+        <a href="services.html#business">Business account</a>
+      </div>
+      <div>
+        <h3>Company</h3>
+        <a href="network.html">Network</a>
+        <a href="track.html">Track a waybill</a>
+        <a href="contact.html">Contact</a>
+      </div>
+      <div>
+        <h3>Desk</h3>
+        <a href="mailto:desk@sare.example">desk@sare.example</a>
+        <p>Mon–Sat, 07:00–18:30</p>
+      </div>
+    </div>
+    <div class="wrap foot__base">
+      <span>© <span data-year></span> Sáré Courier</span>
+      <span>Photography via Pexels. All routes and waybills are fictional.</span>
+      <a href="#main">Back to top ↑</a>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

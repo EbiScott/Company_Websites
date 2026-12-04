@@ -47,7 +47,9 @@ function checkSite(site) {
 
   const localRefs = [...html.matchAll(/(?:href|src)="([^"]+)"/g)]
     .map((m) => m[1])
-    .filter((ref) => !/^(https?:|mailto:|tel:|data:|#)/.test(ref));
+    .filter((ref) => !/^(https?:|mailto:|tel:|data:|#)/.test(ref))
+    .map((ref) => ref.split("#")[0].split("?")[0])
+    .filter(Boolean);
 
   for (const ref of localRefs) {
     const target = ref.startsWith("/") ? join(root, ref) : join(dir, ref);

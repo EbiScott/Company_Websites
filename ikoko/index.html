@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Ikoko — Kitchen &amp; delivery in Lagos</title>
+  <meta name="description" content="Ikoko cooks a short Lagos menu in Surulere and delivers it across the city. One kitchen, one service sheet, one careful handover." />
+  <meta name="theme-color" content="#f2e7d3" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Karla:wght@400;500;600;700&family=Young+Serif&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23f2e7d3'/%3E%3Cpath d='M14 28h36v20H14z' fill='none' stroke='%23211d17' stroke-width='3'/%3E%3Cpath d='M20 28c0-8 5-13 12-13s12 5 12 13' fill='none' stroke='%23a23a25' stroke-width='3'/%3E%3Cpath d='M22 36h20M22 42h14' stroke='%23211d17' stroke-width='3'/%3E%3C/svg%3E" />
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="head">
+    <div class="head__top">
+      <span>Surulere, Lagos / kitchen + dispatch</span>
+      <span>Kitchen 10:00–21:00 / riders 11:00–20:30</span>
+    </div>
+    <div class="head__main">
+      <a class="brand" href="index.html">Ikoko <small>Kitchen &amp; delivery</small></a>
+      <nav class="nav" aria-label="Primary">
+        <a href="index.html" aria-current="page">Home</a>
+        <a href="menu.html">Menu</a>
+        <a href="delivery.html">Delivery</a>
+        <a href="kitchen.html">Kitchen</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <a class="btn btn--red head__cta" href="contact.html">Order / book</a>
+      <button class="menu" type="button" aria-expanded="false" aria-controls="menu-panel">
+        <span class="sr-only">Open menu</span>
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+    <div class="menu-panel" id="menu-panel" hidden>
+      <a href="index.html" aria-current="page">Home</a>
+      <a href="menu.html">Menu</a>
+      <a href="delivery.html">Delivery</a>
+      <a href="kitchen.html">Kitchen</a>
+      <a href="contact.html">Contact</a>
+      <a class="btn btn--red" href="contact.html">Order / book</a>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero">
+      <div class="wrap hero__grid">
+        <div class="hero__copy reveal">
+          <p class="eyebrow">Kitchen no. 04 / Surulere</p>
+          <h1>The pot and the route, <em>on one sheet.</em></h1>
+          <p class="hero__lede">Ikoko cooks a short menu in Surulere and carries it across Lagos. One kitchen, one dispatch sheet, one careful handover at the door.</p>
+          <div class="hero__actions">
+            <a class="btn btn--ink" href="menu.html">See the menu</a>
+            <a class="btn" href="delivery.html">Book a delivery</a>
+          </div>
+          <dl class="hero__meta">
+            <div><dt>Kitchen</dt><dd>Surulere, Lagos</dd></div>
+            <div><dt>Delivery</dt><dd>Island + mainland zones</dd></div>
+            <div><dt>Order window</dt><dd>10:00–20:00</dd></div>
+          </dl>
+        </div>
+
+        <div class="hero__media reveal">
+          <img class="art-img" src="images/hero-jollof.jpg" alt="A pot of smoky jollof rice with grilled chicken and fried plantain" data-edit-image="ikoko-hero" fetchpriority="high" decoding="async" />
+          <div class="ticket ticket--overlay">
+            <div class="ticket__head">
+              <span>Ikoko service sheet</span>
+              <span>No. 0412</span>
+            </div>
+            <p class="ticket__title">Jollof + grill</p>
+            <div class="ticket__rows">
+              <div class="ticket__row"><span>Base</span><span>Smoky jollof</span></div>
+              <div class="ticket__row"><span>Protein</span><span>Grilled chicken</span></div>
+              <div class="ticket__row"><span>Drop</span><span>Yaba / 12:40</span></div>
+            </div>
+            <div class="ticket__foot">
+              <span>Sample ticket</span>
+              <span class="stamp">Pass</span>
+            </div>
+          </div>
+          <div class="hero__caption">
+            <span>Lunch service / cooked to order</span>
+            <span>Photography via Pexels</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--sheet">
+      <div class="wrap">
+        <div class="rule-head reveal">
+          <div>
+            <p class="eyebrow">Today’s pots</p>
+            <h2>Three pots, cooked close.</h2>
+          </div>
+          <p>A short menu keeps the kitchen honest. These are the plates we build around rice, beans, and the grill.</p>
+        </div>
+
+        <div class="sheet">
+          <div class="dish-list">
+            <article class="dish reveal">
+              <img class="art-img" src="images/jollof-plantain.jpg" alt="Jollof rice with fried plantain and grilled chicken" data-edit-image="ikoko-jollof" loading="lazy" decoding="async" />
+              <div>
+                <h3>Smoky jollof</h3>
+                <p>Long-grain rice cooked down with pepper, tomato, and a little smoke. Served with plantain and your choice of protein.</p>
+                <span class="dish__tag">House pot / cooked daily</span>
+              </div>
+              <span class="dish__price">from ₦5,300</span>
+            </article>
+
+            <article class="dish reveal">
+              <img class="art-img" src="images/pot.jpg" alt="A dark pot of rice and stew on a kitchen counter" data-edit-image="ikoko-ofada" loading="lazy" decoding="async" />
+              <div>
+                <h3>Ofada + ayamase</h3>
+                <p>Local rice with a green pepper stew, boiled egg, and beef. The stew is cooked in small batches so the heat stays bright.</p>
+                <span class="dish__tag">Small batch / ask about heat</span>
+              </div>
+              <span class="dish__price">from ₦6,200</span>
+            </article>
+
+            <article class="dish reveal">
+              <img class="art-img" src="images/plantain-corn.jpg" alt="Fried plantain and roasted corn on a plate" data-edit-image="ikoko-beans" loading="lazy" decoding="async" />
+              <div>
+                <h3>Beans + plantain</h3>
+                <p>Slow-cooked honey beans, fried plantain, and a spoon of pepper sauce. A quiet plate that travels well.</p>
+                <span class="dish__tag">Everyday / vegetarian base</span>
+              </div>
+              <span class="dish__price">from ₦4,200</span>
+            </article>
+          </div>
+        </div>
+        <p class="note">The menu changes with the market. Prices are samples for this fictional kitchen; no order is placed from this page.</p>
+      </div>
+    </section>
+
+    <section class="section" id="build">
+      <div class="wrap plate-grid" data-plate-builder>
+        <div class="plate-copy reveal">
+          <p class="eyebrow">The signature</p>
+          <h2>Build a plate.</h2>
+          <p>Choose a base, a protein, and a side. The kitchen ticket updates as you go; the same sheet goes to the pass and to the rider.</p>
+
+          <div class="plate-group" data-plate-group="base">
+            <h3>Base</h3>
+            <div class="plate-options">
+              <button class="plate-choice" type="button" data-plate-choice data-plate-value="Smoky jollof" data-plate-price="3500" aria-pressed="true">Smoky jollof</button>
+              <button class="plate-choice" type="button" data-plate-choice data-plate-value="Ofada rice" data-plate-price="3800" aria-pressed="false">Ofada rice</button>
+              <button class="plate-choice" type="button" data-plate-choice data-plate-value="Honey beans" data-plate-price="3000" aria-pressed="false">Honey beans</button>
+            </div>
+          </div>
+
+          <div class="plate-group" data-plate-group="protein">
+            <h3>Protein</h3>
+            <div class="plate-options">
+              <button class="plate-choice" type="button" data-plate-choice data-plate-value="Grilled chicken" data-plate-price="1800" aria-pressed="true">Grilled chicken</button>
+              <button class="plate-choice" type="button" data-plate-choice data-plate-value="Peppered beef" data-plate-price="2000" aria-pressed="false">Peppered beef</button>
+              <button class="plate-choice" type="button" data-plate-choice data-plate-value="Fried fish" data-plate-price="2200" aria-pressed="false">Fried fish</button>
+              <button class="plate-choice" type="button" data-plate-choice data-plate-value="No protein" data-plate-price="0" aria-pressed="false">No protein</button>
+            </div>
+          </div>
+
+          <div class="plate-group" data-plate-group="side">
+            <h3>Side</h3>
+            <div class="plate-options">
+              <button class="plate-choice" type="button" data-plate-choice data-plate-value="Fried plantain" data-plate-price="700" aria-pressed="true">Fried plantain</button>
+              <button class="plate-choice" type="button" data-plate-choice data-plate-value="Coleslaw" data-plate-price="600" aria-pressed="false">Coleslaw</button>
+              <button class="plate-choice" type="button" data-plate-choice data-plate-value="Extra pepper sauce" data-plate-price="300" aria-pressed="false">Extra pepper sauce</button>
+            </div>
+          </div>
+          <p class="note">This is a demonstration. The ticket is not an order and the kitchen is fictional.</p>
+        </div>
+
+        <aside class="plate-ticket" data-plate-ticket>
+          <div class="plate-ticket__head">
+            <span>Kitchen ticket</span>
+            <span>Sample / 001</span>
+          </div>
+          <p class="plate-ticket__title">One plate</p>
+          <div class="plate-ticket__rows">
+            <div class="plate-ticket__row"><span>Base</span><span data-plate-base>Smoky jollof</span></div>
+            <div class="plate-ticket__row"><span>Protein</span><span data-plate-protein>Grilled chicken</span></div>
+            <div class="plate-ticket__row"><span>Side</span><span data-plate-side>Fried plantain</span></div>
+          </div>
+          <p class="plate-ticket__note" data-plate-note>Sample ticket. This kitchen is fictional; no order is placed.</p>
+          <div class="plate-ticket__foot">
+            <span class="plate-ticket__total" data-plate-total>₦6,000</span>
+            <span class="stamp">Updated</span>
+          </div>
+        </aside>
+        <p class="sr-only" data-plate-status role="status" aria-live="polite"></p>
+      </div>
+    </section>
+
+    <section class="section section--sheet">
+      <div class="wrap">
+        <div class="rule-head reveal">
+          <div>
+            <p class="eyebrow">The combined sheet</p>
+            <h2>One kitchen. Two handovers.</h2>
+          </div>
+          <p>Food leaves the pass. A rider signs for it. The same sheet follows the plate to the door.</p>
+        </div>
+
+        <div class="service-sheet reveal">
+          <div class="service-sheet__col">
+            <p class="eyebrow">The kitchen</p>
+            <h2>Cooked in one room.</h2>
+            <p>Small batches, a short menu, and a pass that stays in sight of the pots. We cook what we can hand over hot.</p>
+            <ul>
+              <li><span>Lunch service</span><span>11:00–15:00</span></li>
+              <li><span>Evening service</span><span>17:00–20:30</span></li>
+              <li><span>Last plate</span><span>20:00</span></li>
+              <li><span>Pre-order</span><span>24 hours</span></li>
+            </ul>
+          </div>
+          <div class="service-sheet__col">
+            <p class="eyebrow">The route</p>
+            <h2>Carried by one team.</h2>
+            <p>A rider collects from the pass, checks the ticket, and confirms the drop before leaving. No third-party handover in the middle.</p>
+            <ul>
+              <li><span>Surulere / Yaba</span><span>25–40 min</span></li>
+              <li><span>Ikoyi / VI</span><span>40–60 min</span></li>
+              <li><span>Lekki Phase 1</span><span>50–75 min</span></li>
+              <li><span>Outside zone</span><span>Quote first</span></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap">
+        <div class="media-band reveal">
+          <img class="art-img" src="images/kitchen.jpg" alt="A cook working at a stove in a small professional kitchen" data-edit-image="ikoko-kitchen" loading="lazy" decoding="async" />
+          <div class="media-band__copy">
+            <p class="eyebrow">The pass</p>
+            <h2>The pass is the promise.</h2>
+            <p>A plate is checked at the pass before it is bagged: lid sealed, side packed, ticket matched. The rider signs the same sheet the kitchen used.</p>
+            <a class="text-link" href="kitchen.html">Inside the kitchen</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--tight">
+      <div class="wrap">
+        <div class="rule-head reveal">
+          <div>
+            <p class="eyebrow">How it works</p>
+            <h2>Three lines on the sheet.</h2>
+          </div>
+        </div>
+        <div class="spec-list">
+          <div class="spec-row"><dt>01 / Order</dt><dd>Choose a plate or send a delivery brief. We confirm the drop zone and the window before cooking.</dd></div>
+          <div class="spec-row"><dt>02 / Cook</dt><dd>The kitchen cooks to the ticket, packs the sides separately, and seals the bag at the pass.</dd></div>
+          <div class="spec-row"><dt>03 / Hand over</dt><dd>The rider checks the ticket at pickup and confirms the named recipient at the door.</dd></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--red">
+      <div class="wrap">
+        <div class="rule-head reveal">
+          <div>
+            <p class="eyebrow">Start a sheet</p>
+            <h2>Pot or route?</h2>
+          </div>
+          <p>Order a plate, book a delivery, or ask us to plan both on the same ticket.</p>
+        </div>
+        <div class="hero__actions">
+          <a class="btn btn--light" href="menu.html">See the menu</a>
+          <a class="btn btn--light" href="delivery.html">Book a delivery</a>
+          <a class="btn btn--light" href="contact.html">Contact the desk</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <div class="wrap foot__grid">
+      <div>
+        <span class="foot__brand">Ikoko</span>
+        <p>A fictional Lagos kitchen and delivery company. One menu, one dispatch sheet, one handover at the door.</p>
+      </div>
+      <div>
+        <h3>Kitchen</h3>
+        <a href="menu.html">Menu</a>
+        <a href="kitchen.html">Our kitchen</a>
+        <a href="contact.html">Pre-orders</a>
+      </div>
+      <div>
+        <h3>Route</h3>
+        <a href="delivery.html">Delivery zones</a>
+        <a href="delivery.html#packing">Packing notes</a>
+        <a href="contact.html">Book a rider</a>
+      </div>
+      <div>
+        <h3>Desk</h3>
+        <a href="mailto:desk@ikoko.example">desk@ikoko.example</a>
+        <p>Mon–Sat, 09:00–20:30</p>
+      </div>
+    </div>
+    <div class="wrap foot__base">
+      <span>© <span data-year></span> Ikoko</span>
+      <span>Photography via Pexels. All dishes, prices, and routes are fictional.</span>
+      <a href="#main">Back to top ↑</a>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

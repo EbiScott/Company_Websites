@@ -5,7 +5,7 @@ import { fileURLToPath } from "node:url";
 import { dirname, join, extname, resolve, relative, sep } from "node:path";
 
 /* ---------------------------------------------------------------------------
-   Local editor for the six company websites.
+   Local editor for the company websites.
 
    Runs on your machine only (`npm run edit`). It serves a same-origin preview of
    each static site, makes the text editable in place, uploads replacement

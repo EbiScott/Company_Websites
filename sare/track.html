@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Track a waybill — Sáré Courier</title>
+  <meta name="description" content="Follow a Sáré waybill from pickup to handover. This is a sample tracking demonstration for a fictional Lagos courier company." />
+  <meta name="theme-color" content="#07161f" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=IBM+Plex+Mono:wght@400;500&family=Public+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%2307161f'/%3E%3Cpath d='M10 42h20l8-20h16' fill='none' stroke='%2327c5c8' stroke-width='4'/%3E%3Ccircle cx='10' cy='42' r='5' fill='%2327c5c8'/%3E%3Ccircle cx='54' cy='22' r='5' fill='%2327c5c8'/%3E%3C/svg%3E" />
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="head">
+    <div class="head__top">
+      <span>Lagos courier / same-day</span>
+      <span>Waybills open 07:00–18:30</span>
+    </div>
+    <div class="head__main">
+      <a class="brand" href="index.html">Sáré <small>Courier</small></a>
+      <nav class="nav" aria-label="Primary">
+        <a href="index.html">Home</a>
+        <a href="services.html">Services</a>
+        <a href="network.html">Network</a>
+        <a href="track.html" aria-current="page">Track</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <a class="btn btn--ink head__cta" href="contact.html">Book a pickup</a>
+      <button class="menu" type="button" aria-expanded="false" aria-controls="menu-panel">
+        <span class="sr-only">Open menu</span>
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+    <div class="menu-panel" id="menu-panel" hidden>
+      <a href="index.html">Home</a>
+      <a href="services.html">Services</a>
+      <a href="network.html">Network</a>
+      <a href="track.html" aria-current="page">Track</a>
+      <a href="contact.html">Contact</a>
+      <a class="btn btn--ink" href="contact.html">Book a pickup</a>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page-head">
+      <div class="wrap page-head__grid">
+        <div>
+          <p class="eyebrow">Track / sample record</p>
+          <h1>Follow the waybill, not the phone calls.</h1>
+        </div>
+        <div class="page-head__aside">
+          <span><b>Pickup</b> / sender and time recorded</span>
+          <span><b>Hub</b> / sort scan before the next leg</span>
+          <span><b>Drop</b> / named recipient or signed handover</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap track-grid">
+        <div class="track-copy reveal">
+          <p class="eyebrow">Waybill lookup</p>
+          <h2>Read the route.</h2>
+          <p>Enter a waybill number to load the sample record. The route, times, and recipient below are fictional; this is a demonstration of the handover trail, not a live shipment.</p>
+          <form class="track-form" data-track-form>
+            <div class="field">
+              <label for="track-code">Waybill number</label>
+              <input id="track-code" name="waybill" type="text" autocomplete="off" placeholder="SAR-0812" minlength="6" required />
+            </div>
+            <button class="btn btn--ink" type="submit">Load waybill</button>
+            <p class="form-status" data-form-status role="status" aria-live="polite"></p>
+            <p class="form-note">Try SAR-0812. Every route shown on this page is a sample.</p>
+          </form>
+          <div class="spec-list" style="margin-top: 1.5rem;">
+            <div class="spec-row"><dt>What closes a waybill</dt><dd>A named handover, a signature, or an agreed drop photograph.</dd></div>
+            <div class="spec-row"><dt>What a scan means</dt><dd>A scan records a handover point, not a guarantee that the next leg has started.</dd></div>
+            <div class="spec-row"><dt>If a route changes</dt><dd>The waybill carries a note. The old time stays visible so the change is honest.</dd></div>
+          </div>
+        </div>
+
+        <div class="track-result" data-waybill-result>
+          <div class="track-result__head">
+            <span>Sample waybill</span>
+            <span>Demo record</span>
+          </div>
+          <h3 class="track-result__code" data-waybill-code>SAR-0812</h3>
+          <p class="track-result__status">Delivered</p>
+          <ol class="track-result__route">
+            <li><time>09:12</time><b>Picked up, Yaba</b><span>Sender</span></li>
+            <li><time>10:04</time><b>Sorted, Surulere hub</b><span>Hub scan</span></li>
+            <li><time>10:38</time><b>With rider, route 08</b><span>In transit</span></li>
+            <li><time>11:26</time><b>Delivered, Lekki Phase 1</b><span>Signed</span></li>
+          </ol>
+          <div class="track-result__foot">
+            <span>1 parcel / bike</span>
+            <span class="track-result__demo">Sample only</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--paper">
+      <div class="wrap">
+        <div class="media-band reveal">
+          <img class="art-img" src="images/parcel.jpg" alt="A courier holding a parcel and a delivery clipboard" data-edit-image="sare-parcel" loading="lazy" decoding="async" />
+          <div class="media-band__copy">
+            <p class="eyebrow">The paper trail</p>
+            <h2>A waybill is a promise with a date on it.</h2>
+            <p>Every scan is a small fact: who held the parcel, where it changed hands, and when. The record stays readable after the delivery is finished.</p>
+            <a class="text-link" href="services.html">How we move a parcel</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap detail-grid">
+        <div>
+          <p class="eyebrow">Questions</p>
+          <h2>Before you call the desk.</h2>
+        </div>
+        <div class="faq">
+          <details>
+            <summary>Is this a live tracking page?</summary>
+            <p>No. Sáré is a fictional company and the waybill record is a demonstration. The form loads the same sample route for any valid-looking code.</p>
+          </details>
+          <details>
+            <summary>What if the recipient is not at the address?</summary>
+            <p>The rider calls the number on the waybill. If the named recipient cannot be reached, the parcel returns to the hub and the waybill stays open until a new handover is agreed.</p>
+          </details>
+          <details>
+            <summary>Can I change the drop address after pickup?</summary>
+            <p>Sometimes. A new address may change the vehicle, the window, or the cost. The change is written on the waybill so both sides are looking at the same route.</p>
+          </details>
+          <details>
+            <summary>What does “signed” mean?</summary>
+            <p>It means the named recipient or an authorised person accepted the parcel and signed the waybill. A drop photograph is used only when the sender has agreed to a contactless handover.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--dark">
+      <div class="wrap">
+        <div class="cta reveal">
+          <div>
+            <p class="eyebrow eyebrow--signal">Need a new waybill?</p>
+            <h2>Start with the pickup.</h2>
+            <p>Tell us where the parcel is, where it is going, and what it is. We will tell you which route fits.</p>
+          </div>
+          <div class="cta__actions">
+            <a class="btn btn--signal" href="contact.html">Book a pickup</a>
+            <a class="btn btn--light" href="network.html">See coverage</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <div class="wrap foot__grid">
+      <div>
+        <span class="foot__brand">Sáré Courier</span>
+        <p>Same-day documents, parcels, and business stock across Lagos. Fictional company, built as a portfolio demonstration.</p>
+      </div>
+      <div>
+        <h3>Services</h3>
+        <a href="services.html#bike">Same-day bike</a>
+        <a href="services.html#van">Scheduled van</a>
+        <a href="services.html#business">Business account</a>
+      </div>
+      <div>
+        <h3>Company</h3>
+        <a href="network.html">Network</a>
+        <a href="track.html">Track a waybill</a>
+        <a href="contact.html">Contact</a>
+      </div>
+      <div>
+        <h3>Desk</h3>
+        <a href="mailto:desk@sare.example">desk@sare.example</a>
+        <p>Mon–Sat, 07:00–18:30</p>
+      </div>
+    </div>
+    <div class="wrap foot__base">
+      <span>© <span data-year></span> Sáré Courier</span>
+      <span>Photography via Pexels. All routes and waybills are fictional.</span>
+      <a href="#main">Back to top ↑</a>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

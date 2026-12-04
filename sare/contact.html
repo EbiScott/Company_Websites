@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Contact — Sáré Courier</title>
+  <meta name="description" content="Book a Sáré courier pickup in Lagos. Send the pickup area, drop area, and parcel details for a sample route and handover plan." />
+  <meta name="theme-color" content="#07161f" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=IBM+Plex+Mono:wght@400;500&family=Public+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%2307161f'/%3E%3Cpath d='M10 42h20l8-20h16' fill='none' stroke='%2327c5c8' stroke-width='4'/%3E%3Ccircle cx='10' cy='42' r='5' fill='%2327c5c8'/%3E%3Ccircle cx='54' cy='22' r='5' fill='%2327c5c8'/%3E%3C/svg%3E" />
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="head">
+    <div class="head__top">
+      <span>Lagos courier / same-day</span>
+      <span>Waybills open 07:00–18:30</span>
+    </div>
+    <div class="head__main">
+      <a class="brand" href="index.html">Sáré <small>Courier</small></a>
+      <nav class="nav" aria-label="Primary">
+        <a href="index.html">Home</a>
+        <a href="services.html">Services</a>
+        <a href="network.html">Network</a>
+        <a href="track.html">Track</a>
+        <a href="contact.html" aria-current="page">Contact</a>
+      </nav>
+      <a class="btn btn--ink head__cta" href="contact.html">Book a pickup</a>
+      <button class="menu" type="button" aria-expanded="false" aria-controls="menu-panel">
+        <span class="sr-only">Open menu</span>
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+    <div class="menu-panel" id="menu-panel" hidden>
+      <a href="index.html">Home</a>
+      <a href="services.html">Services</a>
+      <a href="network.html">Network</a>
+      <a href="track.html">Track</a>
+      <a href="contact.html" aria-current="page">Contact</a>
+      <a class="btn btn--ink" href="contact.html">Book a pickup</a>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page-head">
+      <div class="wrap page-head__grid">
+        <div>
+          <p class="eyebrow">Contact / new waybill</p>
+          <h1>Tell us what needs to move.</h1>
+        </div>
+        <div class="page-head__aside">
+          <span><b>Pickup</b> / area and preferred time</span>
+          <span><b>Drop</b> / area, recipient, and access notes</span>
+          <span><b>Parcel</b> / size, weight, and fragility</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap contact-grid">
+        <div class="reveal">
+          <div class="contact-card">
+            <h2>The desk</h2>
+            <p>Send the route details and we will reply with the vehicle, the window, and the handover plan. This is a demonstration form; no message leaves the page.</p>
+            <a href="mailto:desk@sare.example">desk@sare.example</a>
+            <p style="margin-top: 1.2rem;"><span class="mono">Hours</span><br />Monday–Saturday, 07:00–18:30</p>
+            <p><span class="mono">Hub</span><br />Surulere, Lagos</p>
+          </div>
+          <div class="spec-list" style="margin-top: 1rem;">
+            <div class="spec-row"><dt>Same day</dt><dd>Book before the zone cut-off. We will confirm whether the window is still open.</dd></div>
+            <div class="spec-row"><dt>Van route</dt><dd>Give us the full stop list and the access constraints before the day of movement.</dd></div>
+            <div class="spec-row"><dt>Fragile</dt><dd>Say it early. Packaging is agreed before a rider is assigned.</dd></div>
+          </div>
+        </div>
+
+        <form class="contact-form reveal" data-quote-form>
+          <div class="field">
+            <label for="name">Your name</label>
+            <input id="name" name="name" type="text" autocomplete="name" required />
+          </div>
+          <div class="field">
+            <label for="phone">Phone</label>
+            <input id="phone" name="phone" type="tel" autocomplete="tel" required />
+          </div>
+          <div class="field">
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" autocomplete="email" required />
+          </div>
+          <div class="field">
+            <label for="service">Service</label>
+            <select id="service" name="service" required>
+              <option value="">Choose one</option>
+              <option>Same-day bike</option>
+              <option>Scheduled van</option>
+              <option>Business account</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="pickup">Pickup area</label>
+            <input id="pickup" name="pickup" type="text" placeholder="Yaba" required />
+          </div>
+          <div class="field">
+            <label for="drop">Drop area</label>
+            <input id="drop" name="drop" type="text" placeholder="Lekki Phase 1" required />
+          </div>
+          <div class="field field--full">
+            <label for="details">What is moving?</label>
+            <textarea id="details" name="details" placeholder="One sealed A4 envelope, ready at 10:00." required></textarea>
+          </div>
+          <button class="btn btn--ink" type="submit">Send the route</button>
+          <p class="form-status" data-form-status role="status" aria-live="polite"></p>
+          <p class="form-note">Demo form: nothing is sent or stored. All company details are fictional.</p>
+        </form>
+      </div>
+    </section>
+
+    <section class="section section--paper">
+      <div class="wrap">
+        <div class="media-band reveal">
+          <div class="media-band__copy">
+            <p class="eyebrow">Before the pickup</p>
+            <h2>Pack it like it has to survive Lagos.</h2>
+            <p>Seal the outer edges, protect the corners, and write the waybill code on the parcel. If it is fragile, tell us before the rider leaves the desk.</p>
+            <a class="text-link" href="services.html">Read the service notes</a>
+          </div>
+          <img class="art-img" src="images/van.jpg" alt="A courier loading cartons into a van at a warehouse" data-edit-image="sare-contact" loading="lazy" decoding="async" />
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <div class="wrap foot__grid">
+      <div>
+        <span class="foot__brand">Sáré Courier</span>
+        <p>Same-day documents, parcels, and business stock across Lagos. Fictional company, built as a portfolio demonstration.</p>
+      </div>
+      <div>
+        <h3>Services</h3>
+        <a href="services.html#bike">Same-day bike</a>
+        <a href="services.html#van">Scheduled van</a>
+        <a href="services.html#business">Business account</a>
+      </div>
+      <div>
+        <h3>Company</h3>
+        <a href="network.html">Network</a>
+        <a href="track.html">Track a waybill</a>
+        <a href="contact.html">Contact</a>
+      </div>
+      <div>
+        <h3>Desk</h3>
+        <a href="mailto:desk@sare.example">desk@sare.example</a>
+        <p>Mon–Sat, 07:00–18:30</p>
+      </div>
+    </div>
+    <div class="wrap foot__base">
+      <span>© <span data-year></span> Sáré Courier</span>
+      <span>Photography via Pexels. All routes and waybills are fictional.</span>
+      <a href="#main">Back to top ↑</a>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
