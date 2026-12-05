@@ -15,7 +15,7 @@ build step: every folder is plain HTML, CSS, and JavaScript.
 | `overprint-studio/` | Overprint Studio | Creative studio | Risograph, blue and pink |
 | `lagos-ledger/` | The Lagos Ledger | Media | Broadsheet, columns, drop caps |
 | `sare/` | Sáré Courier | Courier | Navy waybill, cyan signal, route paper |
-| `ikoko/` | Ikoko | Kitchen and delivery | Cream service sheet, charcoal, red |
+| `ikoko/` | Ikoko | Kitchen and delivery | Warm cream service sheet, charcoal, red, amber |
 
 All companies, people, quotes, prices, and market data are fictional and exist
 only for demonstration.

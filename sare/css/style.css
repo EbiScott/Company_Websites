@@ -69,25 +69,6 @@ ul, ol { padding: 0; list-style: none; }
   padding-left: var(--pad);
   padding-right: var(--pad);
 }
-.eyebrow {
-  display: flex;
-  align-items: center;
-  gap: 0.6rem;
-  font-family: var(--mono);
-  font-size: 0.65rem;
-  font-weight: 500;
-  letter-spacing: 0.13em;
-  text-transform: uppercase;
-  color: var(--muted);
-}
-.eyebrow::before {
-  content: "";
-  width: 1.6rem;
-  height: 1px;
-  background: currentColor;
-}
-.eyebrow--light { color: var(--fog); }
-.eyebrow--signal { color: var(--signal); }
 .section {
   padding: clamp(3.4rem, 7vw, 7rem) 0;
   border-top: 1px solid var(--line);
@@ -197,33 +178,16 @@ ul, ol { padding: 0; list-style: none; }
 .head__top span:last-child { color: var(--signal); }
 .head__main {
   display: flex;
-  align-items: center;
+  align-items: flex-end;
   justify-content: space-between;
   gap: 1rem;
-  padding: 0.72rem var(--pad);
-}
-.brand {
-  display: inline-flex;
-  align-items: baseline;
-  gap: 0.55rem;
-  font-family: var(--display);
-  font-size: clamp(1.8rem, 3vw, 2.5rem);
-  font-weight: 600;
-  line-height: 1;
-  letter-spacing: -0.01em;
-  text-transform: uppercase;
-}
-.brand small {
-  font-family: var(--mono);
-  font-size: 0.5rem;
-  font-weight: 400;
-  letter-spacing: 0.15em;
-  color: var(--muted);
+  padding: 0.72rem var(--pad) 0.45rem;
 }
 .nav {
   display: flex;
   align-items: center;
   gap: clamp(0.9rem, 2.2vw, 2rem);
+  padding-bottom: 0.1rem;
 }
 .nav a {
   font-family: var(--mono);
@@ -288,18 +252,26 @@ ul, ol { padding: 0; list-style: none; }
   justify-content: center;
   align-items: flex-start;
 }
-.hero h1 {
-  max-width: 8.5ch;
-  margin: 1rem 0 1.2rem;
+.hero__name {
+  margin: 0 0 0.55rem;
   font-family: var(--display);
-  font-size: clamp(4.4rem, 10.4vw, 9.6rem);
+  font-size: clamp(6.5rem, 15vw, 13.5rem);
   font-weight: 600;
-  line-height: 0.82;
-  letter-spacing: -0.025em;
+  line-height: 0.78;
+  letter-spacing: -0.03em;
   text-transform: uppercase;
 }
-.hero h1 em {
-  display: block;
+.hero__line {
+  max-width: 18ch;
+  margin: 0 0 1.15rem;
+  font-family: var(--display);
+  font-size: clamp(2rem, 4.2vw, 3.6rem);
+  font-weight: 600;
+  line-height: 0.95;
+  letter-spacing: -0.02em;
+  text-transform: uppercase;
+}
+.hero__line em {
   font-style: normal;
   color: var(--signal);
 }
@@ -995,7 +967,8 @@ ul, ol { padding: 0; list-style: none; }
 }
 @media (max-width: 680px) {
   .head__top span:last-child { display: none; }
-  .hero h1 { font-size: clamp(3.8rem, 17vw, 6rem); }
+  .hero__name { font-size: clamp(5.2rem, 24vw, 8.5rem); }
+  .hero__line { font-size: clamp(1.8rem, 8vw, 2.8rem); }
   .hero__meta { grid-template-columns: 1fr; gap: 0.7rem; }
   .hero__media { min-height: 390px; }
   .waybill--overlay { left: 0.7rem; bottom: 3rem; width: calc(100% - 1.4rem); }
