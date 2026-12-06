@@ -161,20 +161,6 @@ ul, ol { padding: 0; list-style: none; }
   background: var(--paper);
   border-bottom: 1px solid var(--ink);
 }
-.head__top {
-  display: flex;
-  justify-content: space-between;
-  gap: 1rem;
-  padding: 0.42rem var(--pad);
-  background: var(--paper);
-  color: var(--muted);
-  border-bottom: 1px solid var(--line);
-  font-family: var(--mono);
-  font-size: 0.54rem;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-}
-.head__top span:last-child { color: var(--red); }
 .head__main {
   display: flex;
   flex-wrap: wrap;
@@ -194,9 +180,10 @@ ul, ol { padding: 0; list-style: none; }
   letter-spacing: -0.03em;
 }
 .brand small {
-  font-family: var(--mono);
-  font-size: 0.48rem;
-  letter-spacing: 0.13em;
+  font-family: var(--sans);
+  font-size: 0.54rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
   text-transform: uppercase;
   color: var(--muted);
 }
@@ -217,16 +204,19 @@ ul, ol { padding: 0; list-style: none; }
   min-height: 42px;
   padding: 0.5rem 0.25rem 0.38rem;
   border-right: 1px solid var(--line);
-  font-family: var(--mono);
-  font-size: 0.6rem;
-  letter-spacing: 0.09em;
+  font-family: var(--sans);
+  font-size: 0.66rem;
+  font-weight: 700;
+  letter-spacing: 0.07em;
   text-transform: uppercase;
 }
 .nav a:last-child { border-right: 0; }
 .nav a::before {
   counter-increment: nav;
   content: "0" counter(nav);
-  font-size: 0.48rem;
+  font-family: var(--sans);
+  font-size: 0.54rem;
+  font-weight: 700;
   color: var(--red);
 }
 .nav a:hover { background: var(--paper-2); }
@@ -840,7 +830,6 @@ ul, ol { padding: 0; list-style: none; }
   .head__main { flex-wrap: nowrap; padding-bottom: 0.65rem; }
   .nav, .head__cta { display: none; }
   .menu { display: inline-flex; }
-  .head__top { font-size: 0.49rem; }
   .hero__grid { grid-template-columns: 1fr; }
   .hero__media { min-height: 470px; }
   .plate-grid, .page-head__grid, .detail-grid, .contact-grid, .service-sheet, .media-band { grid-template-columns: 1fr; }
@@ -850,7 +839,6 @@ ul, ol { padding: 0; list-style: none; }
   .foot__grid { grid-template-columns: 1fr 1fr; }
 }
 @media (max-width: 680px) {
-  .head__top span:last-child { display: none; }
   .hero h1 { font-size: clamp(2.4rem, 11vw, 4rem); }
   .hero__meta { grid-template-columns: 1fr; gap: 0.65rem; }
   .hero__media { min-height: 390px; }
